@@ -29,6 +29,6 @@ O programa permite ao usuário selecionar um tipo de imóvel, calcular o valor d
 Projeto_Aluguel/
 │
 ├── orcamento.py
-├── orcamento.csv
+├── orcamento.csv   # Gerado automaticamente após execução
 └── README.md
 ```
